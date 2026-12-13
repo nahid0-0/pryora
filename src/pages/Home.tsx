@@ -93,11 +93,11 @@ export default function Home() {
           <p className="txt fade">A ring, a chain, a single drop of light. Small things, drawn from one flowing line, made to be worn until they become a part of you.</p>
           <div className="tag fade">FOLLOW THE LINE</div>
           <div className="soc fade">
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Pryora on Instagram">
+            <a href="https://www.instagram.com/pryoraa_" target="_blank" rel="noopener noreferrer" aria-label="Pryora on Instagram">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle className="f" cx="17.2" cy="6.8" r="1.1" /></svg>
               Instagram
             </a>
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Pryora on Facebook">
+            <a href="https://www.facebook.com/priyodokandhakabd" target="_blank" rel="noopener noreferrer" aria-label="Pryora on Facebook">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path className="f" d="M14 8.5h2.5V5H14c-2.2 0-3.8 1.6-3.8 3.8V11H8v3.4h2.2V21h3.6v-6.6h2.5l.5-3.4h-3V9.2c0-.4.3-.7.7-.7Z" /></svg>
               Facebook
             </a>

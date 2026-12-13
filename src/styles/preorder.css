@@ -101,6 +101,7 @@
   .faq summary::after{content:"+";font-family:var(--sans);font-size:22px;color:var(--green);transition:transform .25s}
   .faq details[open] summary::after{transform:rotate(45deg)}
   .faq details p{margin:0 0 20px;max-width:56ch}
+  .faq details p a{color:var(--green);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 
   @media (max-width:900px){
     .phero .in{grid-template-columns:1fr}

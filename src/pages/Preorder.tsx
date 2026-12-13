@@ -252,7 +252,7 @@ export default function Preorder() {
           <div>
             <details open><summary>When do I pay?</summary><p>Only when your piece is delivered. Pay the courier in cash or by card. There is no advance and no deposit.</p></details>
             <details><summary>What if the ship date changes?</summary><p>We will message you straight away with the new date. If it no longer works for you, we cancel the reservation, no questions asked.</p></details>
-            <details><summary>Can I change the size or cancel?</summary><p>Yes, any time before it ships. Reply to our confirmation message or call us with your reservation number.</p></details>
+            <details><summary>Can I change the size or cancel?</summary><p>Yes, any time before it ships. Reply to our confirmation message or call us on <a href="tel:+8801872782303">01872-782303</a> with your reservation number.</p></details>
             <details><summary>Is a pre-order piece the same as the shop piece?</summary><p>Exactly the same. Pre-order only means the batch is still being finished. It comes in the same Pryora pouch and box.</p></details>
           </div>
         </section>
